@@ -14,7 +14,7 @@ cask "treewright" do
     rescue
       nil
     end
-    if replacing.nil? || replacing.to_s == "0.7.1"
+    if replacing.nil? || replacing.to_s == "0.7.2"
       <<~FIRST_INSTALL
         Add the shell integration to your shell's startup file:
           eval "$(treewright shell-init zsh)"     # or bash
@@ -41,25 +41,25 @@ cask "treewright" do
     end
   end
 
-  version "0.7.1"
+  version "0.7.2"
 
   on_macos do
     on_arm do
-      sha256 "ce4f076ae6683eea8447ad84ee81d9a30942ec0c32b7ad563c85ad24a286a379"
+      sha256 "4abd0edd849e97d7b4024defe48a149c5bc75219d5038cdd1320c693ab9b8785"
       url "https://github.com/jay-snyder/treewright/releases/download/v#{version}/treewright_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "431ceaa9f22614f5fd918780b0187f1bc3d0b018c918f54cc142c886357bdd15"
+      sha256 "3f7e4c68440ad897f1f88613ddfdd18cc286af05ca026e57269a610b1467cce0"
       url "https://github.com/jay-snyder/treewright/releases/download/v#{version}/treewright_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "efcaafdec0332ff69f96b048acd166087eba7e50a6560a859befb4b73bbf9be8"
+      sha256 "ea3e0bc08ab9b738af190b7e2e5ed6a230be194ed60c5ecabbcfcc3199ef7f47"
       url "https://github.com/jay-snyder/treewright/releases/download/v#{version}/treewright_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2d5df76aec7538bc226fee2430cf70ee3659d8c1f758fb6136187da6bdfcee8e"
+      sha256 "9ef2b700f8be1499a90c1020f7f307131732ab174f7ae5e7d8e488dfd61d7ef3"
       url "https://github.com/jay-snyder/treewright/releases/download/v#{version}/treewright_#{version}_linux_amd64.tar.gz"
     end
   end
